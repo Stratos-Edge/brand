@@ -2,23 +2,25 @@
 
 Brand identity and media assets for Stratos Edge. The company's Claude tools read `guides/Brand-Guide.md` live from this repo.
 
-**10 November 2026:** the brand has a new mark. Everything current is in `brand-assets/`; everything the mark replaced, and the media built on the old lettermark, is in `legacy/`.
+**30 November 2026:** the current brand (five colours, Work Sans, the coral / steel / green mark, the line-divided wordmark) is in `brand/`, and `guides/Brand-Guide.md` describes it. `brand-assets/` is the 10 November ink-era set and `legacy/` is everything older; both are history, not for use.
 
 ## What is current
 
 ```
 .
 ├─ guides/
-│  └─ Brand-Guide.md        the brand: colours, type, the sky, the marks, devices
-├─ brand-assets/            ready to use; its README says which file goes where
+│  └─ Brand-Guide.md        the brand in words: colours, type, the marks
+├─ brand/                   THE CURRENT BRAND: stratos-brand-guide.pdf, lockup/, wordmark/, mark/, icon/, usage.png; its README is the living brand file
+├─ brand-assets/            the 10 November ink-era set (same layout as below), kept as history
 │  ├─ lockup/               the mark with the wordmark, the fullest form (SVG + PNG, ink and white)
-│  ├─ wordmark/             STRATOS ⋮ EDGE with the three dots as the divider (SVG + PNG, ink and white)
+│  ├─ wordmark/             STRATOS ⋮ EDGE with the retired three-dot divider (SVG + PNG, ink and white)
 │  ├─ mark/                 the S alone: element/, states/, canvas/, animation/
 │  ├─ icon/                 favicon.svg (light, dark in dark mode), favicon.ico, PNGs 16–1024, apple-touch, avatars; light and dark
 │  ├─ show-page/            the live specimen, https://stratos-mark.vercel.app (unlisted)
 │  └─ usage.png             one page showing all of it
 ├─ scripts/
-│  ├─ build-assets.mjs      builds brand-assets/ (npm run build)
+│  ├─ build-assets.mjs      builds brand/ (npm run build)
+│  ├─ build-guide.mjs       builds brand/stratos-brand-guide.pdf from scripts/guide/guide.html
 │  ├─ build-social.mjs      renders brand-assets/social/ from sharing-image.html (npm run social)
 │  ├─ glyphs.py             letter outlines for the wordmark SVGs, run by the build through uv + fontTools
 │  └─ fonts/                Work Sans (variable), the wordmark's typeface, OFL
@@ -32,7 +34,7 @@ npm install
 npm run build
 ```
 
-Needs `ffmpeg` (the video and GIF) and `uv` (fontTools for the outlines, Pillow for the .ico; nothing is installed). `brand-assets/README.md` and `show-page/` are written by hand.
+Then `FINAL=1 node scripts/build-guide.mjs` for the guide PDF. Needs `ffmpeg` (the video and GIF) and `uv` (fontTools for the outlines, Pillow for the .ico; nothing is installed). `brand/README.md`, `brand-assets/README.md` and `show-page/` are written by hand.
 
 The show page deploys as the Vercel project `stratos-mark` (team stratos-edge) from `brand-assets/show-page/`.
 

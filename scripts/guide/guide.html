@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stratos brand guide</title>
+<style>
+/* Stratos brand guide, November 2026. Two US letter pages (1224x1584 each): 1 mark + colour, 2 type + drawings. Labels only.
+   ?page=N shows one; ?all=1 stacks both for the PDF. */
+@font-face{font-family:"Work Sans";src:url("font.ttf");font-weight:100 900}
+@font-face{font-family:"Caveat";src:url("caveat.ttf");font-weight:500}
+:root{--charcoal:#363B3E;--coral:#FF6B4A;--steel:#527D98;--green:#9EC3B8;--hair:rgb(54 59 62 / .16);--muted:rgb(54 59 62 / .62)}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;background:#fff}
+body{font-family:"Work Sans",system-ui,sans-serif;color:var(--charcoal);-webkit-font-smoothing:antialiased}
+.page{position:relative;width:1224px;height:1584px;overflow:hidden;background:#fff;padding:80px 100px 90px;display:flex;flex-direction:column;break-after:page}
+.page[hidden]{display:none}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{width:190px;height:auto;display:block}
+.top span{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+section{position:relative;padding-top:34px;border-top:1px solid var(--hair);margin-top:56px}
+section:first-of-type{margin-top:64px}
+.lab{position:absolute;left:0;top:-7px;padding-right:14px;background:#fff;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--coral)}
+.spec{position:absolute;right:0;top:-6px;padding-left:14px;background:#fff;font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.grow{flex:1;display:flex;flex-direction:column}
+/* mark */
+.marks{display:grid;grid-template-columns:300px 1fr 1fr;grid-template-rows:260px 260px;gap:20px}
+.tile{display:grid;place-items:center;border:1px solid var(--hair)}
+.tile.dark{background:var(--charcoal);border-color:transparent}
+.tile.green{background:var(--green);border-color:transparent}
+.tile.big{grid-row:span 2}
+.tile.big img{width:230px}
+.tile .lock{width:300px}
+.tile .ico{width:120px}
+.tile .row{display:flex;align-items:flex-end;gap:18px}
+.tile .row img{display:block}
+/* colour */
+.chips{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.chips figure{margin:0}
+.chip{height:560px}
+.chips figcaption{margin-top:14px}
+.chips b{display:block;font-size:22px;font-weight:300;letter-spacing:-.03em;line-height:1}
+.chips span{display:block;margin-top:7px;font-size:11px;font-weight:500;letter-spacing:.12em;color:var(--muted)}
+/* type */
+.h{margin:0;font-size:92px;font-weight:300;line-height:.98;letter-spacing:-.05em}
+.h i{font-style:normal;color:var(--coral)}
+.trow{display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:36px;align-items:baseline;margin-top:30px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--coral)}
+.sub{font-size:21px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.body{font-size:16px;font-weight:400;line-height:1.5}
+.hand{font-family:"Caveat",cursive;font-weight:500;line-height:1;color:rgb(54 59 62 / .7);margin:0}
+.hand.big{font-size:100px;margin-top:6px}
+.hand.small{font-size:60px;margin-top:16px}
+.draw{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;align-items:end;margin-top:56px;padding:0 20px}
+#p2{justify-content:space-between}
+.draw img{display:block;height:auto}
+.ground{height:1px;background:var(--hair);margin:0 6px}
+</style>
+</head>
+<body>
+
+<div class="page" id="p1">
+  <div class="top"><img src="lockup-ink.svg" alt="Stratos Edge"><span>Brand guide · November 2026</span></div>
+  <section>
+    <span class="lab">Mark</span><span class="spec">Coral, steel, green · the lockup, then the wordmark, then the S</span>
+    <div class="marks">
+      <div class="tile big"><img src="mark-colour.svg" alt=""></div>
+      <div class="tile"><img class="lock" src="lockup-ink.svg" alt=""></div>
+      <div class="tile dark"><img class="lock" src="lockup-white.svg" alt=""></div>
+      <div class="tile"><div class="row"><img class="ico" src="icon-s.svg" alt=""><img src="icon-s.svg" alt="" style="width:64px"><img src="icon-s.svg" alt="" style="width:32px"><img src="icon-s.svg" alt="" style="width:16px"></div></div>
+      <div class="tile dark"><div class="row"><img class="ico" src="icon-s-dark.svg" alt=""><img src="dots.svg" alt="" style="width:64px"><img src="mark-white.svg" alt="" style="width:64px"></div></div>
+    </div>
+  </section>
+  <section>
+    <span class="lab">Colour</span><span class="spec">The colours carry no meanings</span>
+    <div class="chips">
+      <figure><div class="chip" style="background:#fff;box-shadow:inset 0 0 0 1px var(--hair)"></div><figcaption><b>White</b><span>#FFFFFF</span></figcaption></figure>
+      <figure><div class="chip" style="background:#363B3E"></div><figcaption><b>Charcoal</b><span>#363B3E</span></figcaption></figure>
+      <figure><div class="chip" style="background:#9EC3B8"></div><figcaption><b>Green</b><span>#9EC3B8</span></figcaption></figure>
+      <figure><div class="chip" style="background:#527D98"></div><figcaption><b>Steel</b><span>#527D98</span></figcaption></figure>
+      <figure><div class="chip" style="background:#FF6B4A"></div><figcaption><b>Coral</b><span>#FF6B4A</span></figcaption></figure>
+    </div>
+  </section>
+</div>
+
+<div class="page" id="p2">
+  <div class="top"><img src="lockup-ink.svg" alt="Stratos Edge"><span>Brand guide · November 2026</span></div>
+  <section>
+    <span class="lab">Brand font</span><span class="spec">Work Sans · 300 headlines · 400 body · 600 labels</span>
+    <h1 class="h">Not a silver bullet.<br>Just strategy<i>.</i></h1>
+    <div class="trow">
+      <div class="eyebrow">How we work</div>
+      <div class="sub">Find the expense trapped in how your work gets done.</div>
+      <div class="body">We stay with you for a year and track your results. If you’re not impressed six weeks in, we return your fee.</div>
+    </div>
+  </section>
+  <section>
+    <span class="lab">The handwritten look</span><span class="spec">Caveat Medium · charcoal at 70%</span>
+    <p class="hand big">Don’t beat around the bush.</p>
+    <p class="hand small">(they all sound the same)</p>
+  </section>
+  <section>
+    <span class="lab">Drawings</span><span class="spec">Fine liner, one ink, no faces, no colour</span>
+    <div class="draw">
+      <img src="seller.png" alt="" style="width:430px">
+      <img src="figure.png" alt="" style="width:210px">
+      <img src="bush.png" alt="" style="width:340px">
+    </div>
+    <div class="ground"></div>
+  </section>
+</div>
+
+<script>
+  const q = new URLSearchParams(location.search);
+  if (!q.get("all")) { const n = q.get("page") || "1"; document.querySelectorAll(".page").forEach(s => { s.hidden = s.id !== "p" + n; }); }
+</script>
+</body>
+</html>
